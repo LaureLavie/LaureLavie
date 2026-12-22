@@ -1,9 +1,10 @@
 <div align="center">
 
-⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙
+⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙<br /><br />
+
 ✦ LAURE LAVIE ✦
 
-⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙
+⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙ ◈ ✦ ◈ ⚙<br /><br />
 
 
 <h3>🌙 Architecte d'immersions &amp; couturière de code pour âmes narratives 🌙</h3>
